@@ -197,7 +197,7 @@ Filtros disponíveis no dashboard:
 ## Estrutura do projeto
 
 ```text
-controle-chaves-cefet/
+keyprotect-cefet/
 │
 ├── app.py
 ├── database.db
@@ -256,13 +256,13 @@ controle-chaves-cefet/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/Pedro-fcosta/controle-chaves-cefet.git
+git clone https://github.com/Pedro-fcosta/keyprotect-cefet.git
 ```
 
 ### 2. Entre na pasta do projeto
 
 ```bash
-cd controle-chaves-cefet
+cd keyprotect-cefet
 ```
 
 ### 3. Crie o ambiente virtual
@@ -318,6 +318,10 @@ http://127.0.0.1:5000
 ```
 
 ---
+
+## Segurança e escopo de uso
+
+Esta versão é um protótipo acadêmico para demonstração local com dados fictícios. PIN com hash não substitui autenticação administrativa, controle de acesso, limitação de tentativas ou revisão de segurança. Não exponha o servidor Flask de desenvolvimento à internet nem importe dados pessoais reais para o repositório. Faça cópia do banco antes de qualquer reset.
 
 ## Banco de dados
 
