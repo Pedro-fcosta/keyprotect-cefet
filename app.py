@@ -2,6 +2,7 @@ from flask import Flask, render_template, request, redirect, url_for, flash, sen
 import sqlite3
 from datetime import datetime, timedelta
 import os
+import secrets
 import csv
 import re
 from collections import defaultdict
@@ -18,10 +19,10 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 
 app = Flask(__name__)
-app.secret_key = "chave_secreta_controle_chaves"
+app.secret_key = os.environ.get("FLASK_SECRET_KEY") or secrets.token_hex(32)
 
 
-DATABASE = "database.db"
+DATABASE = os.environ.get("APP_DATABASE", os.path.join(os.path.dirname(os.path.abspath(__file__)), "database.db"))
 
 
 # =========================
@@ -1841,4 +1842,4 @@ def exportar_historico_pdf():
 
 if __name__ == "__main__":
     criar_tabelas()
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="127.0.0.1", port=5000, debug=False)
