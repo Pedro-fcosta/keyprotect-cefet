@@ -1,0 +1,19 @@
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Ignore new local backups and reports; existing demo files remain tracked.
+*_backup.db
+*.db-journal
+*.db-wal
+*.db-shm
+exports/*
+*.db
