@@ -320,6 +320,11 @@ http://127.0.0.1:5000
 ---
 
 ## Segurança e escopo de uso
+### Configuração local
+
+O servidor inicia apenas em `127.0.0.1:5000`, sem modo debug. A variável `FLASK_SECRET_KEY` permite configurar uma chave de sessão persistente; se ausente, uma chave aleatória é criada a cada inicialização (as sessões anteriores deixam de valer). Não publique a chave no Git. `APP_DATABASE` permite apontar para uma cópia local do SQLite, mantendo os dados de demonstração originais.
+
+
 
 Esta versão é um protótipo acadêmico para demonstração local com dados fictícios. PIN com hash não substitui autenticação administrativa, controle de acesso, limitação de tentativas ou revisão de segurança. Não exponha o servidor Flask de desenvolvimento à internet nem importe dados pessoais reais para o repositório. Faça cópia do banco antes de qualquer reset.
 
